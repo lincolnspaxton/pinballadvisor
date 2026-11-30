@@ -379,7 +379,7 @@
       "artists": [],
       "features": [],
       "rules_url": "https://pinballrulesheets.com/stern/led-zeppelin-rulesheet",
-      "primer_url": null
+      "primer_url": "https://pinballprimer.github.io/ledzeppelin_Gweel.html"
     },
     "rush": {
       "opdb_id": "G2Lkd-MNEdK",
@@ -705,5 +705,5 @@
       "primer_url": null
     }
   },
-  "updated": "2026-11-19T18:17:36.062Z"
+  "updated": "2026-11-30T22:37:19.736Z"
 }
