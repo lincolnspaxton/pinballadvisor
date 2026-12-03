@@ -211,7 +211,7 @@
       "artists": [],
       "features": [],
       "rules_url": null,
-      "primer_url": "https://pinballprimer.github.io/medieval_G5pe4.html"
+      "primer_url": "https://pinballprimer.org/medieval_G5pe4.html"
     },
     "attack-from-mars-remake": {
       "opdb_id": "G4do5-MkPnV",
@@ -226,7 +226,7 @@
       "artists": [],
       "features": [],
       "rules_url": null,
-      "primer_url": "https://pinballprimer.github.io/afm_G4do5.html"
+      "primer_url": "https://pinballprimer.org/afm_G4do5.html"
     },
     "twilight-zone": {
       "opdb_id": "GrXzD-MjBPX",
@@ -249,7 +249,7 @@
         "Widebody"
       ],
       "rules_url": null,
-      "primer_url": "https://pinballprimer.github.io/twilightzone_GrXzD.html"
+      "primer_url": "https://pinballprimer.org/twilightzone_GrXzD.html"
     },
     "the-addams-family": {
       "opdb_id": "G4ODR-MDXEy",
@@ -269,7 +269,7 @@
       ],
       "features": [],
       "rules_url": null,
-      "primer_url": "https://pinballprimer.github.io/addams_G4ODR.html"
+      "primer_url": "https://pinballprimer.org/addams_G4ODR.html"
     },
     "monster-bash": {
       "opdb_id": "Gr3EW-MD3Nj",
@@ -288,7 +288,7 @@
       ],
       "features": [],
       "rules_url": null,
-      "primer_url": "https://pinballprimer.github.io/monsterbash_Gr3EW.html"
+      "primer_url": "https://pinballprimer.org/monsterbash_Gr3EW.html"
     },
     "alien": {
       "opdb_id": "G4PBO-MyNeb",
@@ -379,7 +379,7 @@
       "artists": [],
       "features": [],
       "rules_url": "https://pinballrulesheets.com/stern/led-zeppelin-rulesheet",
-      "primer_url": "https://pinballprimer.github.io/ledzeppelin_Gweel.html"
+      "primer_url": "https://pinballprimer.org/ledzeppelin_Gweel.html"
     },
     "rush": {
       "opdb_id": "G2Lkd-MNEdK",
@@ -579,7 +579,7 @@
         "Widebody"
       ],
       "rules_url": null,
-      "primer_url": "https://pinballprimer.github.io/indianajones_G4xZy.html"
+      "primer_url": "https://pinballprimer.org/indianajones_G4xZy.html"
     },
     "star-trek-tng": {
       "opdb_id": "GR6d8-M1rZd",
@@ -602,7 +602,7 @@
         "Widebody"
       ],
       "rules_url": null,
-      "primer_url": "https://pinballprimer.github.io/startrektng_GR6d8.html"
+      "primer_url": "https://pinballprimer.org/startrektng_GR6d8.html"
     },
     "funhouse": {
       "opdb_id": "G5Dz7-Mq139",
@@ -622,7 +622,7 @@
       ],
       "features": [],
       "rules_url": null,
-      "primer_url": "https://pinballprimer.github.io/funhouse_G5Dz7.html"
+      "primer_url": "https://pinballprimer.org/funhouse_G5Dz7.html"
     },
     "theatre-of-magic": {
       "opdb_id": "G5BLE-MQ75Y",
@@ -641,7 +641,7 @@
       ],
       "features": [],
       "rules_url": null,
-      "primer_url": "https://pinballprimer.github.io/theatreofmagic_G5BLE.html"
+      "primer_url": "https://pinballprimer.org/theatreofmagic_G5BLE.html"
     },
     "scared-stiff": {
       "opdb_id": "G4xbP-Mp45Y",
@@ -661,7 +661,7 @@
       ],
       "features": [],
       "rules_url": null,
-      "primer_url": "https://pinballprimer.github.io/scaredstiff_G4xbP.html"
+      "primer_url": "https://pinballprimer.org/scaredstiff_G4xbP.html"
     },
     "rob-zombie": {
       "opdb_id": "G5pp2-MBRK4",
@@ -705,5 +705,5 @@
       "primer_url": null
     }
   },
-  "updated": "2026-11-30T22:37:19.736Z"
+  "updated": "2026-12-03T11:36:57.521Z"
 }
