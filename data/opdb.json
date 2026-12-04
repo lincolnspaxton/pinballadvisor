@@ -199,16 +199,21 @@
       "primer_url": null
     },
     "medieval-madness-remake": {
-      "opdb_id": "G5pe4-MrR1B",
-      "name": "Medieval Madness (Remake Special Edition)",
+      "opdb_id": "G5pe4-MyNkp",
+      "name": "Medieval Madness (Remake)",
       "manufacturer": "Chicago Gaming",
-      "manufacture_date": "2016-01-01",
-      "ipdb_id": null,
+      "manufacture_date": "2015-01-30",
+      "ipdb_id": 6263,
       "type": "ss",
       "display": "dmd",
       "player_count": 4,
-      "designers": [],
-      "artists": [],
+      "designers": [
+        "Brian Eddy"
+      ],
+      "artists": [
+        "John Youssi",
+        "Greg Freres"
+      ],
       "features": [],
       "rules_url": null,
       "primer_url": "https://pinballprimer.org/medieval_G5pe4.html"
@@ -705,5 +710,5 @@
       "primer_url": null
     }
   },
-  "updated": "2026-12-03T11:36:57.521Z"
+  "updated": "2026-12-04T17:59:12.636Z"
 }
